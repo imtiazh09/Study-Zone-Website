@@ -10,6 +10,7 @@ const Components = {
           <a href="#/" class="nav-link" data-path="/">Home</a>
           <a href="#/courses" class="nav-link" data-path="/courses">Courses</a>
           <a href="#/batches" class="nav-link" data-path="/batches">Batches</a>
+          <a href="#/admission" class="nav-link" data-path="/admission">Admission</a>
           <a href="#/about" class="nav-link" data-path="/about">About</a>
           <a href="#/contact" class="nav-link" data-path="/contact">Contact</a>
         </div>
